@@ -1,20 +1,20 @@
 [
   {
-    "updated_at": "2026-11-23",
+    "updated_at": "2026-11-30",
     "note": "Masse monétaire M3 (niveau, devise locale) par zone — scrapé automatiquement depuis tradingeconomics.com (meta description des pages /money-supply-m3). USD : proxy M2 (Fed n'a plus publié M3 depuis 2006). Mis à jour par .github/workflows/fetch-money-supply.yml (hebdomadaire).",
     "series": {
       "USD": {
-        "value": 23342.8,
+        "value": 23532.8,
         "unit": "USD Bn",
-        "period": "2026-08",
+        "period": "2026-10",
         "source": "https://tradingeconomics.com/united-states/money-supply-m2",
         "isProxy": true,
         "proxyLabel": "M2 (M3 non publié par la Fed depuis 2006)"
       },
       "EUR": {
-        "value": 17717267,
+        "value": 17764067,
         "unit": "EUR Mn",
-        "period": "2026-09",
+        "period": "2026-10",
         "source": "https://tradingeconomics.com/euro-area/money-supply-m3",
         "isProxy": false
       },
