@@ -1,6 +1,6 @@
 [
   {
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-07",
     "note": "Masse monétaire M3 (niveau, devise locale) par zone — scrapé automatiquement depuis tradingeconomics.com (meta description des pages /money-supply-m3). USD : proxy M2 (Fed n'a plus publié M3 depuis 2006). Mis à jour par .github/workflows/fetch-money-supply.yml (hebdomadaire).",
     "series": {
       "USD": {
@@ -19,9 +19,9 @@
         "isProxy": false
       },
       "GBP": {
-        "value": 3851812,
+        "value": 3849115,
         "unit": "GBP Mn",
-        "period": "2026-09",
+        "period": "2026-10",
         "source": "https://tradingeconomics.com/united-kingdom/money-supply-m3",
         "isProxy": false
       },
@@ -47,16 +47,16 @@
         "isProxy": false
       },
       "AUD": {
-        "value": 3498.37,
+        "value": 3513.49,
         "unit": "AUD Bn",
-        "period": "2026-09",
+        "period": "2026-10",
         "source": "https://tradingeconomics.com/australia/money-supply-m3",
         "isProxy": false
       },
       "NZD": {
-        "value": 459840,
+        "value": 461497,
         "unit": "NZD Mn",
-        "period": "2026-09",
+        "period": "2026-10",
         "source": "https://tradingeconomics.com/new-zealand/money-supply-m3",
         "isProxy": false
       }
