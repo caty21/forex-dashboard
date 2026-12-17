@@ -1,6 +1,6 @@
 [
   {
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-17",
     "note": "Taux directeurs officiels CB. current/prev = taux annoncés (pas interbancaires). EUR = MRO (DFR+15bps) pour cohérence avec investing.com/TE. prev = taux avant la DERNIÈRE décision (= current si dernière réunion = statu quo). Fichier maintenu automatiquement par .github/workflows/update-rate-decisions.yml (hourly) : quand le taux scrapé sur Trading Economics diffère de 'current', l'ancien 'current' glisse vers 'prev' sans perte de donnée, et 'source' est réécrit pour tracer le changement. Ne plus éditer 'current'/'prev' à la main sauf correction ponctuelle.",
     "decisions": {
       "USD": {
@@ -9,9 +9,9 @@
         "source": "Fed (FOMC) — changement détecté automatiquement le 2026-12-10 via Trading Economics (united-states/interest-rate) : 4% → 4.25%."
       },
       "EUR": {
-        "current": 2.65,
-        "prev": 2.4,
-        "source": "BCE — changement détecté automatiquement le 2026-09-10 via Trading Economics (euro-area/interest-rate) : 2.4% → 2.65%."
+        "current": 2.9,
+        "prev": 2.65,
+        "source": "BCE — changement détecté automatiquement le 2026-12-17 via Trading Economics (euro-area/interest-rate) : 2.65% → 2.9%."
       },
       "GBP": {
         "current": 4,
