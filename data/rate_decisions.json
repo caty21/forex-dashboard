@@ -1,6 +1,6 @@
 [
   {
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "note": "Taux directeurs officiels CB. current/prev = taux annoncés (pas interbancaires). EUR = MRO (DFR+15bps) pour cohérence avec investing.com/TE. prev = taux avant la DERNIÈRE décision (= current si dernière réunion = statu quo). Fichier maintenu automatiquement par .github/workflows/update-rate-decisions.yml (hourly) : quand le taux scrapé sur Trading Economics diffère de 'current', l'ancien 'current' glisse vers 'prev' sans perte de donnée, et 'source' est réécrit pour tracer le changement. Ne plus éditer 'current'/'prev' à la main sauf correction ponctuelle.",
     "decisions": {
       "USD": {
@@ -19,9 +19,9 @@
         "source": "BoE MPC — changement détecté automatiquement le 2026-11-05 via Trading Economics (united-kingdom/interest-rate) : 3.75% → 4%."
       },
       "JPY": {
-        "current": 1.25,
-        "prev": 1,
-        "source": "BoJ — changement détecté automatiquement le 2026-09-18 via Trading Economics (japan/interest-rate) : 1% → 1.25%."
+        "current": 1.5,
+        "prev": 1.25,
+        "source": "BoJ — changement détecté automatiquement le 2026-12-18 via Trading Economics (japan/interest-rate) : 1.25% → 1.5%."
       },
       "CHF": {
         "current": 0,
